@@ -1,5 +1,6 @@
 import { cloudFoundations } from "./cloud-foundations";
 import { linux } from "./linux";
+import { networking } from "./networking";
 import type { CourseModule } from "./types";
 
 /** module ที่มีในคอร์สแต่ยังไม่ได้เขียนสรุป */
@@ -11,7 +12,7 @@ function planned(slug: string, title: string): CourseModule {
 export const modules: CourseModule[] = [
   cloudFoundations,
   linux,
-  planned("networking", "Networking"),
+  networking,
   planned("security", "Security"),
   planned("python-programming", "Python Programming"),
   planned("databases", "Databases"),

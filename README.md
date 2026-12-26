@@ -38,6 +38,13 @@
 | | Bash Shell Scripting |
 | | Linux Software Management |
 | | Managing Linux Log Files |
+| Networking | Introduction to Networking |
+| | Networking Concepts |
+| | Internet Protocol |
+| | Networking in the AWS Cloud |
+| | IP Subnetting |
+| | Additional Networking Protocols |
+| | Additional Networking Technologies |
 
 Module อื่นแสดงชื่อไว้ในหน้าแรก แต่ยังไม่มีสรุป
 
