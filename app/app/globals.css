@@ -1,26 +1,100 @@
 @import "tailwindcss";
 
+/* โหมดกลางคืนผูกกับ <html data-theme="dark"> ไม่ใช่ค่าของระบบโดยตรง */
+@custom-variant dark (&:where([data-theme="dark"], [data-theme="dark"] *));
+
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  color-scheme: light;
+  --bg: #f3f7fc;
+  --sky: #d5e7fb;
+  --surface: #ffffff;
+  --ink: #14213d;
+  --muted: #4a5878;
+  --line: #cddaeb;
+  --accent: #1f4fd8;
+  --accent-soft: #e2ebff;
+  --on-accent: #ffffff;
+  --cloud: #ffffff;
+  --cloud-back: #eaf3fe;
+}
+
+[data-theme="dark"] {
+  color-scheme: dark;
+  --bg: #0c1230;
+  --sky: #111a45;
+  --surface: #151d42;
+  --ink: #eaeeff;
+  --muted: #a9b3d9;
+  --line: #2c3768;
+  --accent: #ffd166;
+  --accent-soft: #2a3057;
+  --on-accent: #1a1c33;
+  --cloud: #2b3873;
+  --cloud-back: #1d2857;
 }
 
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
+  --color-bg: var(--bg);
+  --color-sky: var(--sky);
+  --color-surface: var(--surface);
+  --color-ink: var(--ink);
+  --color-muted: var(--muted);
+  --color-line: var(--line);
+  --color-accent: var(--accent);
+  --color-accent-soft: var(--accent-soft);
+  --color-on-accent: var(--on-accent);
+  --color-cloud: var(--cloud);
+  --color-cloud-back: var(--cloud-back);
+  --font-sans: var(--font-anuphan), system-ui, sans-serif;
+  --animate-drift: drift 14s ease-in-out infinite alternate;
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+  @keyframes drift {
+    from {
+      transform: translateX(-10px);
+    }
+    to {
+      transform: translateX(14px);
+    }
   }
 }
 
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    /* ความสูงของ header ที่ติดด้านบน (h-16 + เส้นขอบ) */
+    scroll-padding-top: calc(4rem + 1px);
+  }
+
+  body {
+    background: var(--bg);
+    color: var(--ink);
+  }
+
+  h1,
+  h2,
+  h3 {
+    text-wrap: balance;
+  }
+
+  button:not(:disabled) {
+    cursor: pointer;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 3px;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+
+    *,
+    ::before,
+    ::after {
+      animation: none !important;
+      transition: none !important;
+    }
+  }
 }
