@@ -24,6 +24,20 @@
 | | AWS S3 Demonstration |
 | | AWS Elastic Compute |
 | | AWS EC2 Demonstration |
+| Linux | Introduction to Linux |
+| | Linux Command Line |
+| | Linux Users and Groups |
+| | Editing Files in Linux |
+| | Working with the Linux File System |
+| | Working with Files in Linux |
+| | Managing Linux File Permissions |
+| | Working with Linux Commands |
+| | Managing Linux Processes |
+| | Managing Linux Services |
+| | The Bash Shell |
+| | Bash Shell Scripting |
+| | Linux Software Management |
+| | Managing Linux Log Files |
 
 Module อื่นแสดงชื่อไว้ในหน้าแรก แต่ยังไม่มีสรุป
 

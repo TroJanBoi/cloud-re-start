@@ -1,4 +1,5 @@
 import type { SelfCheckQuestion } from "@/content/types";
+import { RichText } from "./rich-text";
 
 export function SelfCheck({ questions }: { questions: SelfCheckQuestion[] }) {
   return (
@@ -12,12 +13,12 @@ export function SelfCheck({ questions }: { questions: SelfCheckQuestion[] }) {
         {questions.map(({ question, answer }) => (
           <details key={question} className="group">
             <summary className="flex cursor-pointer list-none items-start justify-between gap-4 py-4 font-semibold hover:text-accent [&::-webkit-details-marker]:hidden">
-              {question}
+              <span><RichText text={question} /></span>
               <svg viewBox="0 0 20 20" className="mt-1.5 size-4 shrink-0 transition-transform group-open:rotate-180" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round" aria-hidden>
                 <path d="m4 7 6 6 6-6" />
               </svg>
             </summary>
-            <p className="pr-8 pb-5">{answer}</p>
+            <p className="pr-8 pb-5"><RichText text={answer} /></p>
           </details>
         ))}
       </div>

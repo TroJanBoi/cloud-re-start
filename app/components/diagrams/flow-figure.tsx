@@ -1,4 +1,5 @@
 import { Fragment } from "react";
+import { RichText } from "@/components/lesson/rich-text";
 
 type FlowNode = { name: string; detail: string };
 
@@ -24,8 +25,8 @@ export function FlowFigure({ nodes, caption }: { nodes: FlowNode[]; caption: str
               </svg>
             )}
             <div className="min-w-0 flex-1 rounded-lg border-2 border-accent bg-surface p-3 text-center">
-              <p className="leading-snug font-semibold">{name}</p>
-              <p className="mt-1 text-sm text-muted">{detail}</p>
+              <p className="leading-snug font-semibold"><RichText text={name} /></p>
+              <p className="mt-1 text-sm text-muted"><RichText text={detail} /></p>
             </div>
           </Fragment>
         ))}

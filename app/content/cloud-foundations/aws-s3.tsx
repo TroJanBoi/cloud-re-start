@@ -1,6 +1,6 @@
 import { DetailExplorer } from "@/components/diagrams/detail-explorer";
 import { FlowFigure } from "@/components/diagrams/flow-figure";
-import { ObjectUrl } from "@/components/diagrams/object-url";
+import { LineAnatomy } from "@/components/diagrams/line-anatomy";
 import { DataTable } from "@/components/lesson/data-table";
 import { DefinitionGrid } from "@/components/lesson/definition-grid";
 import { Note } from "@/components/lesson/note";
@@ -56,7 +56,17 @@ export const awsS3: Lesson = {
       body: (
         <>
           <p>ทุก object มี URL ของตัวเอง ประกอบจากชื่อ bucket, Region และ key</p>
-          <ObjectUrl />
+          <LineAnatomy
+            parts={[
+              { text: "https://" },
+              { text: "my-photos", label: "ชื่อ bucket" },
+              { text: ".s3." },
+              { text: "ap-southeast-7", label: "รหัส Region" },
+              { text: ".amazonaws.com/" },
+              { text: "trip/beach.jpg", label: "object key" },
+            ]}
+            caption="ชื่อ bucket และไฟล์ในภาพเป็นตัวอย่างสมมติ"
+          />
           <p>
             เพราะชื่อ bucket อยู่ใน URL จึงต้องไม่ซ้ำกันทั้งโลก
             และใช้ได้แค่ตัวพิมพ์เล็ก ตัวเลข ขีดกลาง และจุด

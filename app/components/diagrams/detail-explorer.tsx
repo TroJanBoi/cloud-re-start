@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import { RichText } from "@/components/lesson/rich-text";
 
 type Point = string | { term: string; description: string };
 
@@ -29,14 +30,14 @@ export function DetailExplorer({ items }: { items: DetailItem[] }) {
       </ul>
       <div aria-live="polite" className="p-6 md:min-h-72">
         <h3 className="text-xl font-bold">{item.name}</h3>
-        <p className="mt-1 text-lg font-medium">{item.summary}</p>
+        <p className="mt-1 text-lg font-medium"><RichText text={item.summary} /></p>
         <ul className="mt-4 list-disc space-y-2 pl-5 text-muted">
           {item.points.map((point) =>
             typeof point === "string" ? (
-              <li key={point}>{point}</li>
+              <li key={point}><RichText text={point} /></li>
             ) : (
               <li key={point.term}>
-                <strong className="text-ink">{point.term}</strong> {point.description}
+                <strong className="text-ink"><RichText text={point.term} /></strong> <RichText text={point.description} />
               </li>
             ),
           )}

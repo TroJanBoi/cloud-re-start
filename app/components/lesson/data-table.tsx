@@ -1,3 +1,5 @@
+import { RichText } from "./rich-text";
+
 type DataTableProps = { caption: string; head: string[]; rows: string[][] };
 
 export function DataTable({ caption, head, rows }: DataTableProps) {
@@ -27,11 +29,11 @@ export function DataTable({ caption, head, rows }: DataTableProps) {
           {rows.map(([label, ...cells]) => (
             <tr key={label} className="border-t border-line align-top">
               <th scope="row" className="px-4 py-3 font-semibold">
-                {label}
+                <RichText text={label} />
               </th>
               {cells.map((cell, index) => (
                 <td key={index} className="px-4 py-3">
-                  {cell}
+                  <RichText text={cell} />
                 </td>
               ))}
             </tr>

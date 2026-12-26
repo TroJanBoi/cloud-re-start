@@ -1,4 +1,5 @@
 import { cloudFoundations } from "./cloud-foundations";
+import { linux } from "./linux";
 import type { CourseModule } from "./types";
 
 /** module ที่มีในคอร์สแต่ยังไม่ได้เขียนสรุป */
@@ -9,7 +10,7 @@ function planned(slug: string, title: string): CourseModule {
 /** เรียงตามลำดับใน Canvas */
 export const modules: CourseModule[] = [
   cloudFoundations,
-  planned("linux", "Linux"),
+  linux,
   planned("networking", "Networking"),
   planned("security", "Security"),
   planned("python-programming", "Python Programming"),
