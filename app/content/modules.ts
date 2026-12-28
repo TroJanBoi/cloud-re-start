@@ -1,6 +1,7 @@
 import { cloudFoundations } from "./cloud-foundations";
 import { linux } from "./linux";
 import { networking } from "./networking";
+import { security } from "./security";
 import type { CourseModule } from "./types";
 
 /** module ที่มีในคอร์สแต่ยังไม่ได้เขียนสรุป */
@@ -13,7 +14,7 @@ export const modules: CourseModule[] = [
   cloudFoundations,
   linux,
   networking,
-  planned("security", "Security"),
+  security,
   planned("python-programming", "Python Programming"),
   planned("databases", "Databases"),
   planned("aws-architecture", "AWS Architecture"),

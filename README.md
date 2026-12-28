@@ -45,6 +45,25 @@
 | | IP Subnetting |
 | | Additional Networking Protocols |
 | | Additional Networking Technologies |
+| Security | Introduction to Security |
+| | Acceptable Use Policy Example |
+| | Security Life Cycle - Prevention |
+| | Prevention: Network Hardening |
+| | Prevention: System Hardening |
+| | Prevention: Data Security |
+| | Prevention: Public Key Infrastructure |
+| | Amazon Certificate Manager (ACM) Demonstration |
+| | Prevention: Identity Management |
+| | Prevention: AWS Identity and Access Management (IAM) |
+| | Detection |
+| | AWS CloudTrail |
+| | AWS Config |
+| | Response |
+| | Analysis |
+| | AWS Trusted Advisor |
+| | Security Best Practices |
+| | AWS Compliance Program |
+| | AWS Security Resources |
 
 Module อื่นแสดงชื่อไว้ในหน้าแรก แต่ยังไม่มีสรุป
 
